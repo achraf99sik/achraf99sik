@@ -43,8 +43,17 @@ I'm a passionate developer with a strong focus on web and platform development. 
 - **[Sikalfut](https://github.com/achraf99sik/sikalfut):** A JavaScript project showcasing my front-end development skills.
 
 ## GitHub Stats
-![Achraf's GitHub Stats](https://github-readme-stats.vercel.app/api?username=achraf99sik&show_icons=true&theme=dracula)
-![Achraf's GitHub Top Languages](https://github-readme-stats.vercel.app/api/top-langs?username=achraf99sik&locale=en&hide_title=false&layout=compact&langs_count=8&theme=dracula&hide_border=false&order=2)
+<div align="center">
+  <a href="https://github.com/achraf99sik">
+    <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=achraf99sik&show_icons=true&theme=radical&include_all_commits=true&count_private=true" />
+    <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=achraf99sik&layout=compact&langs_count=7&theme=radical" />
+  </a>
+</div>
+<div align="center">
+  <a href="https://github.com/achraf99sik">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=achraf99sik&theme=radical&hide_border=true" alt="Statistiques de contributions" />
+  </a>
+</div>
 
 ## Interests
 - Designing and building scalable web platforms.  
