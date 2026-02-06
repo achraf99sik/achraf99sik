@@ -46,7 +46,7 @@ I'm a passionate developer with a strong focus on web and platform development. 
 <div align="center">
   <a href="https://github.com/achraf99sik">
     <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=achraf99sik&show_icons=true&theme=radical&include_all_commits=true&count_private=true" />
-    <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=achraf99sik&layout=compact&langs_count=6&theme=radical" />
+    <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=achraf99sik&layout=compact&langs_count=7&theme=radical" />
   </a>
 </div>
 <div align="center">
