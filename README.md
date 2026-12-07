@@ -1,88 +1,69 @@
-Hi, I'm Achraf Sikal 👋
 
-Software Engineer | Java & Spring Boot | Backend Development
+# Hello, I'm Achraf Sikal! 👋
 
-I'm a software engineer based in Morocco, focused on building backend systems and scalable web applications.
+## About Me
+I'm a passionate developer with a strong focus on web and platform development. I specialize in PHP, MySQL, TailwindCSS, and JavaScript, and I enjoy creating innovative solutions that solve real-world problems. I thrive on working on collaborative projects, continuously improving my skills, and sharing knowledge with others.
 
-My primary stack is Java 21, Spring Boot, Angular, and PostgreSQL. I work on REST API design, database modeling, authentication, application architecture, and software maintainability.
+## Skills
 
-I enjoy understanding how systems work internally, improving existing codebases, and solving engineering problems through practical implementation.
+![Java](https://img.shields.io/badge/Java-%23007396?style=for-the-badge&logo=java&logoColor=007396&labelColor=FFFFFF)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-%236DB33F?style=for-the-badge&logo=springboot&logoColor=6DB33F&labelColor=FFFFFF)
+![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E?style=for-the-badge&logo=javascript&logoColor=F7DF1E&labelColor=FFFFFF)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=3178C6&labelColor=FFFFFF)
+![Python](https://img.shields.io/badge/Python-%23186497?style=for-the-badge&logo=Python&logoColor=186497&labelColor=FFFFFF)
+![PHP](https://img.shields.io/badge/PHP-%23474A8A?style=for-the-badge&logo=php&logoColor=474A8A&labelColor=FFFFFF)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=DD0031&labelColor=FFFFFF)
+![Laravel](https://img.shields.io/badge/Laravel-%23FF2400?style=for-the-badge&logo=Laravel&logoColor=FF2400&labelColor=FFFFFF)
+![MySQL](https://img.shields.io/badge/MySQL-%2300758F?style=for-the-badge&logo=mysql&logoColor=00758F&labelColor=FFFFFF)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%2300758F?style=for-the-badge&logo=PostgreSQL&logoColor=00758F&labelColor=FFFFFF)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-%2306B6D4?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4&labelColor=FFFFFF)
+![HTML5](https://img.shields.io/badge/HTML5-%23E34F26?style=for-the-badge&logo=html5&logoColor=E34F26&labelColor=FFFFFF)
+![CSS3](https://img.shields.io/badge/CSS3-%231572B6?style=for-the-badge&logo=css3&logoColor=1572B6&labelColor=FFFFFF)
+![BOOTSTRAP](https://img.shields.io/badge/bootstrap-%23520088?style=for-the-badge&logo=bootstrap&logoColor=520088&labelColor=FFFFFF)
 
-Technical Skills
 
-Backend
+## Current Projects
+- **[Horizen (Streaming Platform)](https://github.com/achraf99sik):**  
+  I'm building a platform named *Horizen* using PHP, MySQL, HTML, TailwindCSS, and JavaScript. The platform will include video playback, sections for featured creators, live streaming, and user interaction tools like comments and likes.
 
-"Java" (https://img.shields.io/badge/Java_21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-"Spring Boot" (https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-"Jakarta EE" (https://img.shields.io/badge/Jakarta_EE-007396?style=for-the-badge&logo=jakartaee&logoColor=white)
-"Python" (https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-"Node.js" (https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+- **[Task Management System](https://github.com/Youcode-Classe-E-2024-2025/Achraf_sikal-todo):**  
+  HTML, JavaScript, and TailwindCSS-based application that allows users to create tasks and assign them to others via email. It uses a many-to-many relationship to manage users and tasks effectively.
 
-Frontend
+- **[Project Management Platform](https://github.com/Youcode-Classe-E-2024-2025/achraf_sikal-todo_oop):**  
+  A team collaboration tool using PHP 8, Object-Oriented Programming (OOP), and PDO for database interactions. It facilitates project creation, task tracking, and team management, with intuitive interfaces and dashboards.
 
-"Angular" (https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-"TypeScript" (https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-"JavaScript" (https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-"RxJS" (https://img.shields.io/badge/RxJS-B7178C?style=for-the-badge&logo=reactivex&logoColor=white)
-"Tailwind CSS" (https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+- **[Youdemy Project](https://github.com/Youcode-Classe-E-2024-2025/sikal_achraf-youdemy):**  
+  I'm planning to implement PHP, MySQL, HTML, TailwindCSS, and JavaScript in the udemy clone platform using the Factory Design Pattern and MVC Architecture for scalability and maintainability.
 
-Databases & Infrastructure
+## Notable Projects
+- **[SAS](https://github.com/achraf99sik/SAS):** A project written in C that showcases my understanding of low-level programming.
+- **[Variables-js](https://github.com/achraf99sik/variables-js):** A JavaScript-based project exploring variable handling and scope.
+- **[Achraf-Sikal-mobile](https://github.com/achraf99sik/Achraf-Sikal-mobile):** A responsive design project integrating mockups from Figma.
+- **[PHP_101](https://github.com/achraf99sik/PHP_101):** My first PHP project, demonstrating my journey into backend development.
+- **[Achraf_sikal-todo](https://github.com/achraf99sik/Achraf_sikal-todo):** A simple to-do list application built with CSS and JavaScript.
+- **[Sikalfut](https://github.com/achraf99sik/sikalfut):** A JavaScript project showcasing my front-end development skills.
 
-"PostgreSQL" (https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-"MySQL" (https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-"Redis" (https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-"Docker" (https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-"AWS" (https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-"Git" (https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-"GitHub Actions" (https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+## GitHub Stats
+<div align="center">
+  <a href="https://github.com/achraf99sik">
+    <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=achraf99sik&show_icons=true&theme=radical&include_all_commits=true&count_private=true" />
+    <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=achraf99sik&layout=compact&langs_count=7&theme=radical" />
+  </a>
+</div>
+<div align="center">
+  <a href="https://github.com/achraf99sik">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=achraf99sik&theme=radical&hide_border=true" alt="Statistiques de contributions" />
+  </a>
+</div>
 
-Projects
+## Interests
+- Designing and building scalable web platforms.  
+- Exploring new programming paradigms and design patterns.  
+- Enhancing user experience through clean and responsive design.  
+- Collaborating with teams to create impactful software solutions.
 
-"MizanCOD" (https://github.com/me50/achraf99sik)
+## Contact
+Feel free to reach out to me via:  
+[![](https://img.shields.io/badge/Linkedin-%2300758F?style=for-the-badge&logo=linkedin&logoColor=00758F&labelColor=FFFFFF)](https://www.linkedin.com/in/achraf-sikal/)  
 
-A Moroccan Cash-on-Delivery accounting and reconciliation platform.
-
-- Java 21 and Spring Boot
-- Domain-Driven Design
-- Logistics, financial reconciliation, and accounting workflows
-- Designed around Moroccan COD operations and carrier settlement data
-
-ChainSight
-
-A supply chain management platform focused on business operations and supply chain workflows.
-
-- Java and Spring Boot
-- Modular backend architecture
-- PostgreSQL and Liquibase
-- Procurement, inventory, warehouse, supplier, and product management
-
-"Vendiiko" (https://github.com/achraf99sik)
-
-Professional experience contributing to a business management platform.
-
-- Spring Boot backend development
-- Angular backoffice development
-- PostgreSQL and Redis
-- REST APIs and authentication
-- AWS integrations
-- Refactoring and frontend architecture improvements
-
-Areas of Interest
-
-- Backend engineering and distributed systems
-- Software architecture and design principles
-- Database design and performance optimization
-- API design and application security
-- Linux and low-level programming
-
-GitHub Statistics
-
-<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=achraf99sik&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" /><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=achraf99sik&layout=compact&theme=github_dark&hide_border=true" /><img width="80%" src="https://github-readme-streak-stats.herokuapp.com/?user=achraf99sik&theme=github-dark-blue&hide_border=true" /></div>Connect
-
-""LinkedIn" (https://img.shields.io/badge/LinkedIn-Achraf_Sikal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)" (https://www.linkedin.com/in/achraf-sikal/)
-
-""Portfolio" (https://img.shields.io/badge/Portfolio-sikal.me-black?style=for-the-badge&logo=firefox&logoColor=white)" (https://sikal.me)
-
----
-
-Building software, understanding systems, and improving through engineering.
+Thanks for stopping by! 🚀  
